@@ -19,7 +19,7 @@
             "open_issues": 444,
             "owner": "pot-app",
             "repo": "pot-desktop",
-            "stars": 19317,
+            "stars": 19314,
             "topics": [
               "linux",
               "macos",
@@ -52,7 +52,7 @@
             "open_issues": 212,
             "owner": "tisfeng",
             "repo": "Easydict",
-            "stars": 15450,
+            "stars": 15462,
             "topics": [
               "app",
               "baidu",
@@ -94,7 +94,7 @@
                 "open_issues": 525,
                 "owner": "nextai-translator",
                 "repo": "nextai-translator",
-                "stars": 25081,
+                "stars": 25087,
                 "topics": [
                   "browser-extension",
                   "chatgpt",
@@ -120,10 +120,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-11-23T09:31:56Z",
-                "open_issues": 327,
+                "open_issues": 328,
                 "owner": "immersive-translate",
                 "repo": "immersive-translate",
-                "stars": 19900,
+                "stars": 19902,
                 "topics": [
                   "chrome-extension",
                   "safari-extension",
@@ -149,7 +149,7 @@
                 "open_issues": 233,
                 "owner": "ChatGPTBox-dev",
                 "repo": "chatGPTBox",
-                "stars": 10787,
+                "stars": 10785,
                 "topics": [
                   "browser-extension",
                   "chatgpt",
@@ -178,7 +178,7 @@
                 "open_issues": 16,
                 "owner": "chathub-dev",
                 "repo": "chathub",
-                "stars": 10669,
+                "stars": 10664,
                 "topics": [
                   "all-in-one",
                   "browser-extension",
@@ -209,10 +209,10 @@
                 "language": "Emacs Lisp",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-21T08:53:54Z",
-                "open_issues": 208,
+                "open_issues": 210,
                 "owner": "karthink",
                 "repo": "gptel",
-                "stars": 3573,
+                "stars": 3572,
                 "topics": [
                   "chatgpt",
                   "emacs",
@@ -409,7 +409,7 @@
                 "open_issues": 11,
                 "owner": "nextai-translator",
                 "repo": "bob-plugin-openai-translator",
-                "stars": 5656,
+                "stars": 5658,
                 "topics": [
                   "bobplugin",
                   "chatgpt",
@@ -534,7 +534,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-10-20T10:19:31Z",
-                "open_issues": 873,
+                "open_issues": 876,
                 "owner": "ChatGPTNextWeb",
                 "repo": "NextChat",
                 "stars": 88983,
@@ -577,7 +577,7 @@
                 "open_issues": 245,
                 "owner": "mckaywrigley",
                 "repo": "chatbot-ui",
-                "stars": 33313,
+                "stars": 33309,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:10.327Z"
@@ -619,7 +619,7 @@
                 "open_issues": 49,
                 "owner": "anse-app",
                 "repo": "chatgpt-demo",
-                "stars": 7904,
+                "stars": 7903,
                 "topics": [
                   "astro",
                   "chatgpt",
@@ -649,7 +649,7 @@
                 "open_issues": 192,
                 "owner": "enricoros",
                 "repo": "big-AGI",
-                "stars": 7169,
+                "stars": 7166,
                 "topics": [
                   "agi",
                   "ai-agents",
@@ -729,7 +729,7 @@
                 "open_issues": 331,
                 "owner": "binary-husky",
                 "repo": "gpt_academic",
-                "stars": 71733,
+                "stars": 71738,
                 "topics": [
                   "academic",
                   "chatglm-6b",
@@ -756,7 +756,7 @@
                 "open_issues": 262,
                 "owner": "chenfei-wu",
                 "repo": "TaskMatrix",
-                "stars": 33883,
+                "stars": 33880,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:21:10.327Z"
@@ -913,7 +913,7 @@
                 "open_issues": 0,
                 "owner": "danishashko",
                 "repo": "geo-aeo-tracker",
-                "stars": 336,
+                "stars": 335,
                 "topics": [
                   "aeo",
                   "ai-search",
@@ -968,7 +968,7 @@
                 "open_issues": 1391,
                 "owner": "chatboxai",
                 "repo": "chatbox",
-                "stars": 42554,
+                "stars": 42560,
                 "topics": [
                   "assistant",
                   "chatbot",
@@ -1044,7 +1044,7 @@
                 "open_issues": 12,
                 "owner": "DevEmperor",
                 "repo": "WristAssist",
-                "stars": 124,
+                "stars": 123,
                 "topics": [
                   "ai",
                   "android",
@@ -1085,7 +1085,7 @@
                 "open_issues": 525,
                 "owner": "nextai-translator",
                 "repo": "nextai-translator",
-                "stars": 25081,
+                "stars": 25087,
                 "topics": [
                   "browser-extension",
                   "chatgpt",
@@ -1114,7 +1114,7 @@
                 "open_issues": 3,
                 "owner": "liou666",
                 "repo": "polyglot",
-                "stars": 2587,
+                "stars": 2586,
                 "topics": [
                   "azure",
                   "chatgpt",
@@ -1211,10 +1211,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-05-22T14:02:20Z",
-            "open_issues": 1998,
+            "open_issues": 1999,
             "owner": "Aider-AI",
             "repo": "aider",
-            "stars": 50288,
+            "stars": 50287,
             "topics": [
               "anthropic",
               "chatgpt",
@@ -1249,7 +1249,7 @@
             "open_issues": 124,
             "owner": "TheR1D",
             "repo": "shell_gpt",
-            "stars": 12329,
+            "stars": 12327,
             "topics": [
               "chatgpt",
               "cheat-sheet",
@@ -1287,7 +1287,7 @@
             "open_issues": 106,
             "owner": "yihong0618",
             "repo": "bilingual_book_maker",
-            "stars": 9955,
+            "stars": 9958,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:10.327Z"
@@ -1329,7 +1329,7 @@
             "open_issues": 58,
             "owner": "yihong0618",
             "repo": "xiaogpt",
-            "stars": 7082,
+            "stars": 7085,
             "topics": [
               "chatgpt",
               "llms",
@@ -1355,7 +1355,7 @@
             "open_issues": 80,
             "owner": "BuilderIO",
             "repo": "ai-shell",
-            "stars": 5311,
+            "stars": 5310,
             "topics": [
               "ai"
             ]
@@ -1378,7 +1378,7 @@
             "open_issues": 85,
             "owner": "charmbracelet",
             "repo": "mods",
-            "stars": 4520,
+            "stars": 4521,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:10.327Z"
@@ -1399,7 +1399,7 @@
             "open_issues": 61,
             "owner": "eli64s",
             "repo": "readme-ai",
-            "stars": 3016,
+            "stars": 3015,
             "topics": [
               "agents",
               "ai",
@@ -1437,8 +1437,8 @@
             "id": 459468857,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-08-22T02:43:43Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T08:48:44Z",
+            "open_issues": 0,
             "owner": "Zhengqbbb",
             "repo": "cz-git",
             "stars": 1540,
@@ -1536,7 +1536,7 @@
             "open_issues": 12,
             "owner": "onllm-dev",
             "repo": "onWatch",
-            "stars": 775,
+            "stars": 776,
             "topics": [
               "ai-api-monitoring",
               "antigravity",
@@ -1610,7 +1610,7 @@
             "open_issues": 7,
             "owner": "shep-ai",
             "repo": "shep",
-            "stars": 290,
+            "stars": 291,
             "topics": [
               "agent-orchestration",
               "agentic-ai",
@@ -2007,7 +2007,7 @@
                 "open_issues": 15,
                 "owner": "tbxark",
                 "repo": "ChatGPT-Telegram-Workers",
-                "stars": 3819,
+                "stars": 3818,
                 "topics": [
                   "bot",
                   "chatgpt",
@@ -2155,7 +2155,7 @@
                 "open_issues": 15,
                 "owner": "myreader-io",
                 "repo": "myGPTReader",
-                "stars": 4392,
+                "stars": 4391,
                 "topics": [
                   "ai",
                   "chatgpt",
@@ -2192,11 +2192,11 @@
                 "id": 522158088,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T11:09:50Z",
-                "open_issues": 54,
+                "last_commit": "2026-11-28T13:43:41Z",
+                "open_issues": 67,
                 "owner": "zhayujie",
                 "repo": "CowAgent",
-                "stars": 48116,
+                "stars": 48122,
                 "topics": [
                   "ai",
                   "ai-agent",
@@ -2242,7 +2242,7 @@
                 "open_issues": 89,
                 "owner": "ConnectAI-E",
                 "repo": "feishu-openai",
-                "stars": 5620,
+                "stars": 5617,
                 "topics": [
                   "chatgpt",
                   "chatgpt-api",
@@ -2374,10 +2374,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-25T01:37:26Z",
-                "open_issues": 373,
+                "open_issues": 378,
                 "owner": "openai",
                 "repo": "openai-cookbook",
-                "stars": 77542,
+                "stars": 77550,
                 "topics": [
                   "chatgpt",
                   "gpt-4",
@@ -2395,15 +2395,15 @@
               "repo_info": {
                 "archived": false,
                 "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
-                "homepage": "https://app.docsgpt.cloud/",
+                "homepage": "https://www.docsgpt.cloud/",
                 "id": 596516907,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T19:52:15Z",
+                "last_commit": "2026-11-28T15:13:59Z",
                 "open_issues": 78,
                 "owner": "arc53",
                 "repo": "DocsGPT",
-                "stars": 18388,
+                "stars": 18391,
                 "topics": [
                   "agent-builder",
                   "agents",
@@ -2491,10 +2491,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T15:43:44Z",
-                "open_issues": 1023,
+                "open_issues": 1026,
                 "owner": "mem0ai",
                 "repo": "mem0",
-                "stars": 69549,
+                "stars": 69585,
                 "topics": [
                   "agentic-memory",
                   "agentic-memory-system",
@@ -2527,10 +2527,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-26T17:46:19Z",
-                "open_issues": 1611,
+                "open_issues": 1621,
                 "owner": "run-llama",
                 "repo": "llama_index",
-                "stars": 53032,
+                "stars": 53044,
                 "topics": [
                   "agents",
                   "application",
@@ -2562,7 +2562,7 @@
                 "open_issues": 104,
                 "owner": "zilliztech",
                 "repo": "GPTCache",
-                "stars": 8236,
+                "stars": 8234,
                 "topics": [
                   "aigc",
                   "autogpt",
@@ -2633,7 +2633,7 @@
                 "open_issues": 21,
                 "owner": "dqbd",
                 "repo": "tiktokenizer",
-                "stars": 1730,
+                "stars": 1729,
                 "topics": [
                   "chatgpt",
                   "nextjs",
@@ -2676,7 +2676,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:54:14.338Z",
+    "last_updated": "2026-11-28T18:52:37.930Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of apps and tools that not only use the new ChatGPT API, but also allow users to configure their own API keys, enabling free and on-demand usage of their own quota.",
@@ -2688,7 +2688,7 @@
       "open_issues": 61,
       "owner": "reorx",
       "repo": "awesome-chatgpt-api",
-      "stars": 6454,
+      "stars": 6452,
       "topics": [
         "awesome",
         "awesome-list",
